@@ -1,4 +1,4 @@
 # QUIZ-1_Simple_Bank_Account_System
 #  SHELL
-<img width="1168" height="916" alt="image" src="https://github.com/user-attachments/assets/7d507c2f-2738-421c-895f-677fff407b94" />
+<img width="851" height="379" alt="image" src="https://github.com/user-attachments/assets/840d0651-2ec3-4dee-b25a-588da4b436f1" />
 
